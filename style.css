@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-top: 10px;
+    font-family: 'Tahoma';
+}
+
+
+.container {
+    display: flex;
+    justify-content: flex-start; /* Выравнивание по горизонтали (лево) */
+    align-items: flex-start;     /* Выравнивание по вертикали (верх) */
+    height: 100vh;               /* Высота на весь экран */
+}
+
+
+h1 {
+    text-align: center;      /* Заголовок по центру */
+    margin-bottom: 40px;    /* Отступ снизу (подберите нужное число) */
+}
+ 
+
+img {
+    display: block;       /* Убирает лишние отступы снизу */
+    margin-left: auto;
+    margin-right:auto;    /* центрирует через отступы */
+    max-width: 100%;      /* Картинка не будет шире экрана */
+    height: auto;         /* Сохраняет пропорции при изменении размера */
+    border-radius: 10px;  /* (Опционально) Закругляет углы */
+}
+
+.container {
+    display: flex;          /* Включает режим гибких блоков (в ряд) */
+    justify-content: center; /* Выравнивает картинки по центру строки */
+    gap: 20px;              /* Удобный способ задать отступ МЕЖДУ картинками */
+    margin-top: 30px;       /* Отступ всей группы от заголовка */
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+
+
+
+#page2 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Настройки для второй картинки */
+#page3 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+
+#page4 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-left: 100px;
+}
+
+
+
